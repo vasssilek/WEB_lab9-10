@@ -1,0 +1,25 @@
+<section class="task">
+  <div>
+    <h2>Завдання одновимірні масиви</h2>
+    <p>
+      Створіть масив з п'яти прізвищ і виведіть їх на екран
+      стовпчиком, починаючи з останньої.
+    </p>
+  </div>
+
+  <div>
+    <button class="button" (click)="showReversed()">
+      <span>Показати прізвища у зворотньому порядку</span>
+    </button>
+  </div>
+</section>
+
+<section class="task">
+  <h2>Прізвища</h2>
+
+  <div>
+    <div *ngFor="let s of reversedList">
+      <p>{{ s }}</p>
+    </div>
+  </div>
+</section>
